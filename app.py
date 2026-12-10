@@ -4,7 +4,7 @@ import numpy as np
 import joblib
 import os
 import plotly.express as px
-
+import imblearn
 # Set page layout and configuration
 st.set_page_config(
     page_title="ML Facility Suitability Classifier",

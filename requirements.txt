@@ -4,3 +4,4 @@ numpy==2.4.6
 joblib==1.6.0
 plotly==5.24.1
 scikit-learn==1.6.1
+imbalanced-learn==0.14.2
